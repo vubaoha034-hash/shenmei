@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\Administrator\OneDrive\ÎÄµµ\×ãÇò\shenmei-vpd-resume-20261006\scripts\vpd_codex_takeover.py", line 212, in <module>
+    main()
+  File "C:\Users\Administrator\OneDrive\ÎÄµµ\×ãÇò\shenmei-vpd-resume-20261006\scripts\vpd_codex_takeover.py", line 68, in main
+    holder = assert_actual_writer(ROOT, lock, args.actor)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\OneDrive\ÎÄµµ\×ãÇò\shenmei-vpd-resume-20261006\visual_memory\vpd_root_authority.py", line 71, in assert_actual_writer
+    holder = check_actor(root, lock, actor, os.environ.get('CODEX_THREAD_ID'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Administrator\OneDrive\ÎÄµµ\×ãÇò\shenmei-vpd-resume-20261006\visual_memory\vpd_root_authority.py", line 65, in check_actor
+    require(actor == 'ROOT_EXECUTOR' and actual_thread_id == holder,
+  File "C:\Users\Administrator\OneDrive\ÎÄµµ\×ãÇò\shenmei-vpd-resume-20261006\visual_memory\vpd_task_lock.py", line 21, in require
+    raise TaskLockError(code)
+visual_memory.vpd_task_lock.TaskLockError: WORKER_STATE_WRITE_NOT_AUTHORIZED

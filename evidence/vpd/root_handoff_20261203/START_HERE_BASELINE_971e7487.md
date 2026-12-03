@@ -1,0 +1,277 @@
+# START HERE — 强制执行入口
+
+<!-- LIU_PLUGIN_REQUEST_REFERENCE_RUNTIME_20261006 -->
+插件新参考入口补充：先读最新原生锁，再读 `plugins/visual-aesthetic-workflow/REQUEST_REFERENCE_RUNTIME.json` 和 `plugins/visual-aesthetic-workflow/v0.1.2/SKILL.md`。同一私有插件运行0.1.2、Site第4版已发布，ChatGPT新聊天真实compile_transfer_plan已返回地图以外/for liuxiansheng请求草稿；管理页刷新工具目录已实测。旧“修改地图文字”聊天仍报告内部工具错误，未声称已恢复，失败记录保留；可用验收入口https://chatgpt.com/c/6ac4d667-64d0-83ea-a6a6-782cf1719f03。新参考用user_request及真实reference_source，不重绑山野集，不套用其绿底模板；SHA未知可省略，插件仍未看图，制作前须实际核对原件。此为调用修复，不改变主线、已认可摄影、S7真人PENDING、计数或唯一下一动作；旧CURRENT_RELEASE、连接证据与S7入口按原字节作历史保存，不覆盖此运行补充。完整证据目录见runtime pointer；工程及新聊天调用通过不作审美通过。
+<!-- END_LIU_PLUGIN_REQUEST_REFERENCE_RUNTIME_20261006 -->
+
+<!-- LIU_PLUGIN_ACTUALLY_CONNECTED_20261006 -->
+刘先生·视觉设计工作流已在本ChatGPT账户实际安装并连接，至少一次真实get_current_workflow调用及原始tool结果绑定已通过独立核对。先读本分支最新原生锁和当前receipt，再读 plugins/visual-aesthetic-workflow/CONNECTION_VERIFICATION.json 与 evidence/vpd/codex_takeover_20261003/liuxiansheng_content_transfer_20261005/plugin_installation_20261006/README.md。旧S7_FINAL_REUSE.md、CURRENT_RELEASE.json及HTTP401记录按原哈希冻结，表示当时未验证，不覆盖本次已授权安装与真实运行。此连接记录不改变作品、主线、真人门、版本预算或唯一下一动作。实际入口https://chatgpt.com/plugins/plugin_asdk_app_sites_e3827109d9348191a163f8f785ef2b4c?directoryTab=personal，选择“在聊天中试用”或新聊天@选中插件后调用get_current_workflow；生产反馈写入/回读及当前Codex会话直接工具发现仍未验证。
+<!-- END_LIU_PLUGIN_ACTUALLY_CONNECTED_20261006 -->
+
+<!-- INDEPENDENT_WORKER_CURRENT_ENTRY_20261003 -->
+最新授权与 worker 入口：先读原生任务锁，再读 `continuity/vpd/codex_takeover_20261003/WORKER_CURRENT_REUSE.md`。2026-10-04刘先生明确授权同一方向持续制作、独立审核和修复，直到内部审核通过；本次授权取代三版两修订停止上限，保留累计版本、全部失败、主线、摄影保护与真人最终验收。授权原话见 `continuity/vpd/codex_takeover_20261003/CONTINUOUS_REPAIR_AUTHORIZATION_20261004.json`。V3真人REJECTED及V1–V3真实AI_FAIL不改写；冻结7fd7777f摄影认可不撤回。worker不能改主线，根执行者唯一写业务状态。下方三版耗尽、等待追加范围或旧验收下一动作均为历史，不覆盖当前原生锁。
+<!-- END_INDEPENDENT_WORKER_CURRENT_ENTRY_20261003 -->
+
+<!-- CHAZUO_DRIVE_PRIMARY_ARCHIVE_ENTRY_20261003 -->
+历史摄影归档阶段（2026-10-03）：`continuity/vpd/codex_takeover_20261003/SOURCE_RECOVERY_DRIVE_REUSE.md`保留原件、局部摄影修补、透明层、素材及旧三版的Drive文件ID、revision与SHA。摄影7fd7777f后来已获真人认可；不再等待这个历史摄影验收。当前成品、审核与唯一下一动作先从原生锁和WORKER_CURRENT_REUSE.md读取；Drive为图片主存储，Figma源文件保留。
+<!-- END_CHAZUO_DRIVE_PRIMARY_ARCHIVE_ENTRY_20261003 -->
+
+<!-- FIRST_PHOTO_LOCAL_RECOVERY_ENTRY_20261003 -->
+历史摄影恢复阶段（2026-10-03）：`continuity/vpd/codex_takeover_20261003/SOURCE_RECOVERY_REUSE.md`记录第一张局部去字背景重建及一次修补工具操作；不是找回隐藏无字原件。摄影7fd7777f已获真人认可并冻结。旧三版海报否决保留；持续同方向文字制作权限已在当前授权覆盖，后续只从原生锁接续，不执行历史等待步骤。
+<!-- END_FIRST_PHOTO_LOCAL_RECOVERY_ENTRY_20261003 -->
+
+<!-- INDEPENDENT_REVIEW_SKILL_ENTRY_20261003 -->
+多角色与实际审核skill入口：读取原生任务锁及下方原件纠偏后，读 `continuity/vpd/codex_takeover_20261003/REVIEW_FIRST_REUSE.md`。已实际完成独立五图像素审核及真人结论隐藏后的核对；官方design-critique固定版本与项目必要适配可复用，仍是实验方法。摄影成功与文字失败分别保留，当前作品仍为AI_FAIL/真人REJECTED，唯一下一动作及既有预算不扩大。
+<!-- END_INDEPENDENT_REVIEW_SKILL_ENTRY_20261003 -->
+
+<!-- CODEX_REFERENCE_FEEDBACK_CORRECTION_20261003 -->
+最新纠偏先读 `continuity/vpd/codex_takeover_20261003/RECONCILE_REFERENCE_AND_FEEDBACK.md`。已通过网页实际原件和全幅像素对比确认：用户评价的第一张为网页生成图1（e7af9c9e…），与16:24上传图（a579e846…）像素相同；它不是R4。旧R4摄影认可绑定已撤回，三版保留为AI_FAIL和真人否定结果。不得只凭旧恢复回执重新认定认可底图，也不得自动增加第四版。
+<!-- END_CODEX_REFERENCE_FEEDBACK_CORRECTION_20261003 -->
+
+<!-- CODEX_BOUNDED_CHAZUO_DELIVERY_20261003 -->
+本轮已明确授权Codex制作茶作成品及Figma写入，取代该任务旧零额度/Chat-only限制；历史限制仍保留原范围。按下文读取当前任务锁后，若 `codex_takeover.task_id` 为 `VPD-CHAZUO-CODEX-COMPLETE-POSTER-20261003-01`，继续读 `continuity/vpd/codex_takeover_20261003/REUSE_FINAL.md`：真实成品、源节点、精确PNG恢复、独立审稿、依赖和失败边界均在此。三版/两修订已用尽，当前动作以任务锁为准，不按历史下一步再出图。
+保存与冷进入补充：接着读 `continuity/vpd/codex_takeover_20261003/ENTRY_RECOVERY_NOTES.md`。其中保留首次新克隆的真实哈希失败、限定字节保存修复、全新上下文的实际PNG恢复验证、源节点真实类型与冷环境字体加载条件；这些工程验证不把AI_FAIL改为通过。最终审查与恢复证据以最新原生receipt引用为准。
+<!-- END_CODEX_BOUNDED_CHAZUO_DELIVERY_20261003 -->
+
+<!-- UNIFIED_USER_INSTRUCTION_20261003 -->
+## 最新用户执行偏好与总审核权限（2026-10-03）
+
+- 本项目与统一指挥管理的其他项目一样，尽量使用 **GPT-6.1 Sol，Max 思考强度**。这项当前用户偏好优先于旧模型/思考强度默认值；实际模型与强度须从可观察的执行设置核对，无法使用时如实记录原因，不得只在提示词写名称就宣称已切换。
+- 统一指挥负责审核、验收、调度和推进既有授权任务。**只有刘先生明确要求，才可改变项目主线目标或既定主线路线。** 测试失败、审稿意见、新资料、旧任务结束和审核者的个人判断，均不单独授权总审核者改主线；原协议内已经授权的有界修订继续按原范围执行。
+- 这次只更新上述执行偏好与审核权限；当前任务、唯一下一动作、候选身份、已认可成果、预算、真人门和自动化暂停状态仍以本项目原生状态为准。模型偏好本身不要求切换 Chat/Work，也不启动或重跑业务。
+- 本次指令与接续定位：`continuity/vpd/mainline_recovery_20261002/UNIFIED_COMMAND_USER_INSTRUCTION_20261003.json`。此回执不是第二个任务索引，也不宣称五个运行会话已经切换模型。
+<!-- END_UNIFIED_USER_INSTRUCTION_20261003 -->
+
+版本：`4.2.2`
+状态：`MANDATORY`
+
+<!-- VPD_TASK_LOCK_ENTRY_V1 -->
+当前用户锁定主线：`continuity/vpd/MAINLINE_LOCK_20261001.md`；机器执行合同：`continuity/vpd/MAINLINE_CONTRACT_20261001.json`。在既有基础上按完整成品→内容→画幅→第二风格→交付推进。仅凭实际测试失败/无收益等证据，按合同作有界局部修订；不得因旧任务、教程或临时偏好改主线。历史结果保留，单一任务锁不变。
+
+## VPD 视觉蒸馏任务专用入口
+
+本段适用于视觉蒸馏系统的接管、继续、完整流程和状态修复；其他路线照其范围执行。
+权威仓库为 `vubaoha034-hash/shenmei`，工作分支为
+`visual-program-distillation-v2-photography-design-20260814`，新聊天先核对该分支最新提交。
+先读 `PROJECT_CONTROL_ADAPTER.json` 的 `task_lock` 与 `workflow`，再读：
+
+1. `VPD_PROJECT_ROADMAP.md`：完整步骤、交付物、通过条件、提速预算和新聊天接续方式；
+2. `continuity/vpd/CURRENT_TASK_LOCK.json`：唯一当前任务、进展与下一动作；
+3. `continuity/vpd/LATEST_CHECKPOINT.json`：最新检查点和本步骤所需证据。
+
+```bash
+python scripts/verify_visual_memory.py --vpd-state --status-card
+```
+
+检查失败即停止写入或出图。当前下一动作只从任务锁读取，不执行历史文件的旧下一步。
+同一提交已核验信息复用，历史正文按当前任务需要读取；不要每轮重做全量接管。
+写入前再次读取远端；并发前进先协调，禁止覆盖。发布后独立回读，未回读不声称同步。
+完成一项就更新同一任务锁、检查点和既有账本；汇报已完成、未完成、下一步和保存版本。
+反馈图不自动成为母参考，未知旧执行不自动重放；本地检查不证明模型绑定或审美通过。
+<!-- END_VPD_TASK_LOCK_ENTRY_V1 -->
+
+## 0. 审美 Skill 设计治理｜全仓强制前置
+
+凡涉及以下任一任务，**在读取具体视觉 Skill 之前，必须先读取**：
+
+`AESTHETIC_SKILL_DESIGN_CHARTER.md`
+
+适用范围：
+
+- 新建视觉 / 审美 / 海报 / 品牌 / 图片生成 Skill；
+- 修改现有视觉 Skill；
+- 从成熟视觉 Skill 派生新 Skill；
+- 修改 Prompt Compiler、Variation Engine、Color Engine、Typography、Texture、Quality Gate；
+- 因“结果不好看”准备继续增加视觉规则、阈值、分类、validator 或失败码。
+
+核心治理要求：
+
+1. 审美 Skill 优先设计成**紧凑 Prompt Compiler**，不是规则百科；
+2. 先找 5—8 个高杠杆视觉变量，再停止加规则；
+3. 必须区分 `correctness problem` 与 `taste problem`；工程验证可以防错，不能证明好看；
+4. 已经优秀且成熟的上游视觉 Skill，默认采用 **upstream 100% + thin wrapper**，不得轻易重写；
+5. 如果出现“规则越来越多，结果越来越僵 / 越来越模板化”，默认动作是删规则或回退，而不是继续补规则；
+6. 若必须大幅改变成熟 Skill 的构图、色彩、字体、纹理、variation 或质量门槛，应新建实验 Skill，而不是污染稳定 Skill。
+
+本节优先于各视觉路线内部的“为了更高级而加规则”类做法，但不覆盖事实正确性、安全、品牌名、人物身份、用户明确尺寸等 correctness 硬约束。
+
+## 1. 最高优先级路由
+
+任何执行者先判断任务类型。当前仓库包含六条路线：
+
+1. 每日或单次完整餐饮品牌案例；
+2. 单张餐饮海报与独立视觉素材；
+3. 明确要求可编辑 Figma 源文件的正式品牌系统；
+4. 私人审美评分与校准；
+5. 餐饮经营总控；
+6. 旅行视频 / 照片的极简 Zine 转换。
+
+同一任务涉及多条路线时分别通过相关硬门槛。根入口优先于旧子目录入口。
+
+## A. 每日或单次完整餐饮品牌案例｜V4.2 主流程
+
+适用：
+
+- 每天 09:00 自动生成品牌案例；
+- 系统自主确定品牌与品类；
+- 一套十张独立品牌案例；
+- 空间、门头、定制字标、故事、产品、海报、包装和运营触点的完整展示；
+- 小红书品牌设计案例；
+- 用户要求参考品牌案例图采用多模块整版呈现；
+- 用户明确说不用 Figma。
+
+必须读取：
+
+1. `DAILY_AUTOBRAND_SYSTEM_V4.md`；
+2. `rules/DAILY_CASE_10_IMAGE_STRUCTURE_V4.md`；
+3. `rules/BOARD_LAYOUT_PRESENTATION_RULES_V4.md`；
+4. `rules/BRAND_WORDMARK_AND_TYPOGRAPHY_RULES_V4.md`；
+5. `rules/DAILY_CASE_QUALITY_GATE_V4.md`；
+6. 每日任务另读 `schedules/DAILY_0900_BRAND_CASE_V4.md`。
+
+强制结果：
+
+```text
+1 个完整餐饮品牌
+→ 定制变形中文品牌字标
+→ 10 张独立 3:2 横版案例展示图
+→ 每张 1 个主视觉中心 + 0—3 个辅助模块
+→ 空间、字标、故事、产品、海报、包装、运营触点和总结全部覆盖
+→ 配角物料跨页去重
+→ 大多数页面极少文字
+→ 无可见页码与序列号
+→ 建立品牌专属色彩人格与十张色温节奏
+→ 逐张审查
+→ READY
+```
+
+### V4.2 最高优先级硬规则
+
+1. **十张必须是十个独立图片文件。**禁止用一张十页合板、十宫格或长图代替。
+2. **默认单页为 `3:2` 横版，推荐 `2400 × 1600 px`，PNG。**用户指定尺寸时以用户要求为准。
+3. **页面内禁止出现 `01`、`02`、`03` 等页码、章节序列号或提案式编号。**内部 manifest 可以记录顺序，但不得把编号画进图片。
+4. **品牌 Logo 必须是设计过的定制字标。**不得直接套用现成黑体、宋体、圆体、书法体或其他字体冒充 Logo。
+5. **只有品牌主角允许适度跨页重复。**主角包括主字标、核心超级符号、主产品和核心空间气质。
+6. **配角物料原则上只重点展示一次。**袋子、围裙、杯子、菜单牌、桌牌、小票、会员卡、吊牌、餐具包等一旦在专属页面完整展示，后续页面不得再次作为主要内容。
+7. **全套仅允许 1—2 张中等文字密度页面。**其余页面以图像、比例和留白表达，禁止每页大段解释。
+8. **统一不等于模板复制。**十张至少使用四种版式骨架，并形成满版、留白、产品主导、空间主导和系统主导之间的节奏变化。
+9. **禁止连续复用近期项目的中心语义。**近 7 个有效项目中已使用的品类、品牌名核心字、视觉隐喻、品牌人格与主色逻辑必须主动避让。
+10. **不得把暖色与暖米色底当作默认审美答案。**每个项目必须先定义品牌色彩人格，再确定页面底色、图像色温、文字对比和强调色。
+11. **十张必须形成可见的色温与明度节奏。**除非有明确品牌证据，暖米色、奶油色、黄棕纸张底不得超过 3 张；至少 4 张不得使用暖米或奶油底；至少 2 张使用冷色或中性底；至少 1 张使用深色、低明度或强对比背景。例外必须写入 `CASE_MANIFEST.json`。
+12. **同一页面不得让主图、背景、文字和强调色全部同时偏暖。**至少有一层承担冷、中性或深色对比。
+13. **整套至少使用三类背景家族。**可从冷白、灰白、雾蓝灰、浅灰绿、矿物灰、深灰、炭黑、中性纸白、品牌色实底和局部暖底中选择。
+14. **最近 7 个项目必须审计色温惯性。**若最近两套均为暖调，下一套必须优先采用冷、中性或深色主导方向，除非用户明确指定暖调。
+15. **参考图只用于学习展示机制。**不得复制参考品牌名、字标、超级符号、水印、设计公司页脚、二维码、联系方式或完整商业外观。
+
+### 色彩策略最低凭证
+
+生成前必须在内部 brief 或 `CASE_MANIFEST.json` 中记录：
+
+```text
+brand_color_personality:
+primary_palette:
+background_families:
+temperature_map:
+warm_dominant_board_count:
+contrast_plan:
+recent_color_repetition_check:
+color_exception_reason: null
+```
+
+没有这些字段，不得开始十张扩展。
+
+### 工具边界
+
+- Figma 不是依赖、前置条件或验收条件；
+- 允许图像生成系统直接生成完整品牌案例展示页；
+- Adobe、Photoshop、Illustrator 均为可选后期工具；
+- 不得要求用户自行拼版；
+- 生成完成不等于质量通过。
+
+## B. 单张餐饮海报与独立视觉素材
+
+适用：单张海报、单个产品主视觉、独立海报备选或品牌项目中的单素材。
+
+读取：
+
+1. `AESTHETIC_SKILL_DESIGN_CHARTER.md`；
+2. `skills/restaurant-poster-art-director/SKILL.md`；
+3. `generation/RESTAURANT_POSTER_IMAGE_RULES_V1.md`；
+4. `config/restaurant-poster-generation.v1.json`；
+5. calibration 文件。
+
+独立海报的多风格配额不得套用到 V4.2 十张品牌案例内部。`READY_TO_POST` 必须通过产品、文字、实际尺寸与 100% 检查。
+
+## C. 可编辑 Figma 正式品牌系统｜仅明确请求时使用
+
+只有用户明确要求以下内容时，才进入旧 Figma-first 路线：
+
+- 可编辑 Figma 文件；
+- 组件库、变量和 node ID；
+- 生产级设计协作文件；
+- 明确要求 Figma 三页验证或十页 Frame。
+
+读取：
+
+1. `AESTHETIC_SKILL_DESIGN_CHARTER.md`；
+2. `restaurant_design_system/START_HERE.md`；
+3. `restaurant_design_system/FIGMA_FIRST_NO_ADOBE_PIPELINE_V1.md`；
+4. 该路线要求的 Skill、配置与 validator。
+
+不得把该路线强加给每日品牌案例、直接整版生成或用户明确说“不用 Figma”的任务。
+
+## D. 私人审美评分
+
+读取：
+
+- `AESTHETIC_SKILL_DESIGN_CHARTER.md`（仅当任务涉及修改/新建审美 Skill 时强制；普通评分不必重复读取）；
+- `skills/personal-aesthetic-critic/SKILL.md`；
+- 品牌项目需要正式量化时读取 `skills/restaurant-brand-aesthetic-gate/SKILL.md`；
+- rubric、penalties、schema 与 calibration。
+
+快速视觉判断不必伪装成正式评分。锚点不足时 `personal_fit` 必须为 `null`，未验证结果不得标记 `OFFICIAL`。
+
+## E. 餐饮经营总控
+
+凡涉及菜单、价格、活动、会员、供应商、厨房、前厅、排班、损耗、食安、试点或多店推广，读取：
+
+1. `restaurant_operations_system/START_HERE.md`；
+2. `skills/restaurant-operations-master/SKILL.md`；
+3. 当前阶段工作流、配置、真实经营数据与当前有效法规证据。
+
+没有真实基线只能诊断；食品安全、负贡献或高峰不可执行是 `BLOCKER`；没有试点 PASS 不得 `ROLLOUT_READY`。
+
+## F. 旅行视频 / 照片极简 Zine
+
+适用：
+
+- 旅行视频帧或旅行照片转视觉；
+- 用户点名 `gc-minimal-zine-poster` 并要求旅行影像适配；
+- 用户使用中性入口 `$zine`；
+- 同一批照片要求每张独立生成；
+- 用户明确指定 `16:9` 或其他比例。
+
+必须读取：
+
+1. `AESTHETIC_SKILL_DESIGN_CHARTER.md`；
+2. `skills/zine/SKILL.md`；
+3. `skills/gc-travel-zine-poster-v1/SKILL.md`；
+4. 该 Skill 要求读取的 `skills/gc-travel-zine-poster-v1/UPSTREAM_SKILL.md`。
+
+### 最高优先级原则
+
+- 本地实现是上游 `gc-minimal-zine-poster-v0-1` 的 **thin wrapper**；
+- 不得再恢复本地旅行视觉家族、55% 照片占比阈值、结构转译最低要求、`REJECTED_*` 审美失败码、cheapness detector 或大型 reference-conditioning 规则；
+- 只允许必要适配：画幅、真实照片作为上游 Image Anchor 的素材来源、用户明确提供的事实地名、多图独立交付；
+- 上游 Prompt Compiler、Variation Engine、Color Engine、Typography、Texture、Negative Constraints、Workflow、Quality Gate 保持原样；
+- `$zine` 只负责中性路由，不得作为视觉风格词进入最终图像 Prompt；
+- `$tear-paper` / “撕纸效果”已废弃为生产入口。收到旧调用时不得直接生成，只能提示切换到 `$zine`；
+- 若未来需要大幅改变上游审美机制，新建实验 Skill，不得继续修改 canonical wrapper。
+
+## 混合任务
+
+经营结论和视觉交付分别通过独立闸门。漂亮设计不能覆盖亏损、食安或执行问题；经营逻辑也不能覆盖错字、产品错误、结构错误、色彩同质化和弱品牌逻辑。
+
+## 隐私
+
+仓库为 public 时，不上传逐笔流水、员工个人信息、供应合同、私人照片、账号或其他敏感数据。只提交脱敏模板、聚合证据和稳定的非敏感设计记录。

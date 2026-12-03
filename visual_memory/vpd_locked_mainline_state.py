@@ -224,6 +224,8 @@ def _takeover_budget(budget):
 
 def _validate_codex_takeover(root, lock, cp, adapter):
     """Bounded successor in the existing lock; a receipt is never a second task index."""
+    from .vpd_root_authority import validate_native_mirrors
+    validate_native_mirrors(root, lock, cp, adapter)
     take = lock['codex_takeover']
     require(take == cp.get('codex_takeover') == adapter['current_mainline'].get('codex_takeover')
             and take.get('task_id') == lock.get('current_task_id') == TAKEOVER_TASK and

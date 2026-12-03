@@ -1,0 +1,56 @@
+{
+  "recorded_utc": "2026-12-03T05:23:11.764732+00:00",
+  "runs": [
+    {
+      "name": "writer-policy-tests",
+      "command": [
+        "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/visual_memory",
+        "-p",
+        "test_vpd_root_authority.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\vpd\\root_handoff_20261203\\writer-policy-tests.log"
+    },
+    {
+      "name": "old-root-real-identity",
+      "command": [
+        "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+        "-B",
+        "scripts/vpd_codex_takeover.py",
+        "--check-writer",
+        "--actor",
+        "ROOT_EXECUTOR"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\vpd\\root_handoff_20261203\\old-root-real-identity.log"
+    },
+    {
+      "name": "frozen-runtime-old-root-real-identity",
+      "command": [
+        "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+        "-B",
+        "scripts/vpd_frozen_runtime_entry.py",
+        "--runtime-root",
+        "C:/Users/Administrator/.codex/visualizations/2026/12/03/01a23a0f-c76f-7450-846f-fa08be9fab38/vpd-frozen-runtime",
+        "--mode",
+        "writer",
+        "--",
+        "--check-writer",
+        "--actor",
+        "ROOT_EXECUTOR"
+      ],
+      "exit_code": 0,
+      "log": "evidence\\vpd\\root_handoff_20261203\\frozen-runtime-old-root-real-identity.log"
+    }
+  ],
+  "policy_tests_are_simulated_inputs": true,
+  "CODEX_THREAD_ID_changed": false,
+  "business_state_writes": 0
+}

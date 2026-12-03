@@ -1,0 +1,62 @@
+{
+  "schema": "vpd-root-handoff-native-transaction-result/v1",
+  "command": [
+    "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1130-87-0_26.1130.87.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+    "-B",
+    "scripts/vpd_frozen_runtime_entry.py",
+    "--runtime-root",
+    "C:/Users/Administrator/.codex/visualizations/2026/12/03/01a23a0f-c76f-7450-846f-fa08be9fab38/vpd-frozen-runtime",
+    "--mode",
+    "writer",
+    "--",
+    "--receipt",
+    "evidence/vpd/root_handoff_20261203/NATIVE_ROOT_HANDOFF_RECEIPT_20261203.json",
+    "--status",
+    "VPD_CODEX_CHAZUO_CORRECT_SOURCE_REFERENCE_STUDY_DELIVERED",
+    "--next",
+    "LIU_REVIEW_LIUXIANSHENG_CONTENT_TRANSFER",
+    "--focus",
+    "LIUXIANSHENG_REFERENCE_TYPOGRAPHY_CONTENT_TRANSFER_EXPERIMENT",
+    "--versions",
+    "3",
+    "--revisions",
+    "2",
+    "--actor",
+    "ROOT_EXECUTOR"
+  ],
+  "actual_old_root_thread_id": "01a0ffab-c9b7-7c40-b55b-e51535c156dd",
+  "exit_code": 0,
+  "elapsed_seconds": 730.184,
+  "recorded_utc": "2026-12-03T05:48:06.676688+00:00",
+  "lock_revision": 356,
+  "checkpoint_sequence": 378,
+  "next_required_action": "LIU_REVIEW_LIUXIANSHENG_CONTENT_TRANSFER",
+  "root_authority": {
+    "schema": "vpd-single-root-authority/v1",
+    "task_id": "VPD-CHAZUO-CODEX-COMPLETE-POSTER-20261003-01",
+    "active_thread_id": "01a23a0f-c76f-7450-846f-fa08be9fab38",
+    "previous_thread_id": "01a0ffab-c9b7-7c40-b55b-e51535c156dd",
+    "successor_workspace": "C:/Users/Administrator/OneDrive/文档/ChatGPT/蒸馏审美",
+    "effective_from_lock_revision": 356,
+    "authorization": {
+      "path": "evidence/vpd/root_handoff_20261203/AUTHORIZATION_AND_IDENTITIES.json",
+      "sha256": "2ec40087a9bad989fb732d83c3a244dc98f7ffb9d4e370b66bc2bb348387552b"
+    },
+    "enforcement_scope": "COOPERATING_NATIVE_STATE_ENTRYPOINT_NOT_HOST_GLOBAL_LOCK"
+  },
+  "all_business_files_rolled_back_on_failure": null,
+  "before_sha256": {
+    "continuity/vpd/CURRENT_TASK_LOCK.json": "4eee3b6aec2ee8979bc96f3e1193636caa986b16d779bd8bdd15263e1652428f",
+    "continuity/vpd/LATEST_CHECKPOINT.json": "2b610d64a76ac69c7ed44154c0bd050d633fc38f4fcba11c8f2a2816e6f7195b",
+    "PROJECT_CONTROL_ADAPTER.json": "ef2fa16ca5e02ce603797d56e44cf149be4dd52929bf45d4411faa7e496cf792",
+    "continuity/vpd/state_ledger/commercial_design_pipeline.jsonl": "36de7d094271a4329384e7e3ee49a4ace8ccf5ce5b1af48aa1285b8d092181d9"
+  },
+  "after_sha256": {
+    "continuity/vpd/CURRENT_TASK_LOCK.json": "bf9ec56ebcd66810bab53cab6851bb32b1ada8da124a0528a480ec4fa1134e1f",
+    "continuity/vpd/LATEST_CHECKPOINT.json": "b9e0ddf6847f39319875649b57beef98c82c50594f795047a6e3fbb59bfbc030",
+    "PROJECT_CONTROL_ADAPTER.json": "ff6757661c6d7458081bc9abaf92710687b8774f2e6dc846d15fcc0973ece6d0",
+    "continuity/vpd/state_ledger/commercial_design_pipeline.jsonl": "1a48892d89024d1b167c0c6ccde6520f0199f92c61e1c51c2af97fc0e87e5822"
+  },
+  "publication_status": "NOT_PUBLISHED",
+  "real_successor_writer_execution_verified": false
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "vpd-root-handoff-source-freeze/v1",
+  "base_commit": "bea5098849448a5b5960b129a5d1b927e90abc36",
+  "status": "CANDIDATE_NOT_EFFECTIVE",
+  "files": [
+    {
+      "path": "scripts/vpd_codex_takeover.py",
+      "sha256": "2d5d78e76fdca14b6157fb7d90436da66fd50090f97dfe31449ef68460b03140"
+    },
+    {
+      "path": "scripts/vpd_frozen_runtime_entry.py",
+      "sha256": "e8d3004505fcc8538c6c89d1243d0f4abde984c2e894b1e7b70ed553a407d122"
+    },
+    {
+      "path": "visual_memory/vpd_root_authority.py",
+      "sha256": "c2f46bc2a88dd3f04853f9aa8a66d6b01bd8ade6052e79ad28aeebb118ed4d4b"
+    },
+    {
+      "path": "visual_memory/vpd_locked_mainline_state.py",
+      "sha256": "1440e35df4870397e57d6ce8f107af1abff894dc991e1bfee3244e23259bb673"
+    },
+    {
+      "path": "tests/visual_memory/test_vpd_root_authority.py",
+      "sha256": "254ac071d7f37063d90aaeefcf6ec1a9a8f9c4420e0e781f5619af76d97f9161"
+    },
+    {
+      "path": "evidence/vpd/root_handoff_20261203/NATIVE_ROOT_HANDOFF_RECEIPT_20261203.json",
+      "sha256": "c3e7ac33d1f047f4f9df89728e4cf62fa5409fbd75be9d34ffc28d9ccc0aa2c9"
+    }
+  ],
+  "actual_old_thread_id": "01a0ffab-c9b7-7c40-b55b-e51535c156dd",
+  "intended_successor_thread_id": "01a23a0f-c76f-7450-846f-fa08be9fab38",
+  "full_native_validation_required": true,
+  "independent_engineering_review_required": true,
+  "real_successor_writer_check": "Must be run by successor in its own thread after publication; no environment spoofing"
+}

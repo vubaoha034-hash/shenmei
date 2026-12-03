@@ -61,7 +61,17 @@ def write_transaction(updates):
             if tmp.exists():tmp.unlink()
 
 def main():
-    a=argparse.ArgumentParser(); a.add_argument('--receipt',required=True); a.add_argument('--status',required=True); a.add_argument('--next',required=True); a.add_argument('--focus',required=True); a.add_argument('--versions',type=int,default=0); a.add_argument('--revisions',type=int,default=0); a.add_argument('--actor',choices=['ROOT_EXECUTOR']); args=a.parse_args()
+    a=argparse.ArgumentParser(); a.add_argument('--receipt'); a.add_argument('--status'); a.add_argument('--next'); a.add_argument('--focus'); a.add_argument('--versions',type=int,default=0); a.add_argument('--revisions',type=int,default=0); a.add_argument('--actor',choices=['ROOT_EXECUTOR']); a.add_argument('--check-writer',action='store_true'); args=a.parse_args()
+    from visual_memory.vpd_root_authority import assert_actual_writer, next_record
+    if args.check_writer:
+        lock = read(LOCK)
+        holder = assert_actual_writer(ROOT, lock, args.actor)
+        print(json.dumps({'mode':'READ_ONLY_WRITER_IDENTITY_CHECK', 'active_thread_id':holder,
+                          'actual_thread_id':os.environ.get('CODEX_THREAD_ID'),
+                          'lock_revision':lock['revision'], 'business_state_writes':0}))
+        return
+    if any(getattr(args, name) is None for name in ['receipt','status','next','focus']):
+        a.error('--receipt, --status, --next and --focus are required for mutation')
     if not 0<=args.versions<=3 or not 0<=args.revisions<=2: raise ValueError('BUDGET_EXCEEDED')
     current_branch=subprocess.check_output(['git','branch','--show-current'],cwd=ROOT,text=True).strip()
     if current_branch!=BRANCH: raise ValueError('BRANCH_DRIFT')
@@ -69,6 +79,7 @@ def main():
     local=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     if remote!=local: raise ValueError('REMOTE_ADVANCED_RECONCILE_BEFORE_WRITE')
     lock,cp,adapter=read(LOCK),read(CP),read(ADAPTER)
+    assert_actual_writer(ROOT, lock, args.actor)
     from visual_memory.vpd_task_lock import evidence_bytes
     ledger='continuity/vpd/state_ledger/commercial_design_pipeline.jsonl'
     originals={ROOT/rel:(ROOT/rel).read_bytes() for rel in [LOCK,CP,ADAPTER,ledger]}
@@ -80,16 +91,17 @@ def main():
     if receipt.get('task_id')!=TASK or receipt.get('status')!=args.status or receipt.get('next_required_action')!=args.next:raise ValueError('RECEIPT_STATE_MISMATCH')
     if receipt.get('budget')!={'formal_versions_used':args.versions,'revisions_used':args.revisions}:raise ValueError('RECEIPT_BUDGET_MISMATCH')
     prior=lock.get('codex_takeover')
+    authority_record = next_record(ROOT, lock, receipt)
     if prior and (args.versions<prior['budget']['formal_versions_used'] or args.revisions<prior['budget']['revisions_used']): raise ValueError('BUDGET_ROLLBACK')
     if prior and args.versions>prior['budget']['formal_versions_used']+1: raise ValueError('NON_SERIAL_VERSION')
     now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat()
     take={**(prior or {}),'task_id':TASK,'status':args.status,'next_required_action':args.next,'authorization':ref(BASE+'EXECUTION_AUTHORIZATION.json'),'photo_protection':ref(BASE+'PHOTO_PROTECTION.json'),'receipt':ref(args.receipt),'budget':{'formal_versions_max':3,'formal_versions_used':args.versions,'revisions_max':2,'revisions_used':args.revisions,'photo_generations':0,'paid_compute_usd':0,'training':0,'automations':0,'second_style':0},'human_verdict':receipt.get('human_verdict','PENDING'),'candidate_promoted':False,'state_writer':'ROOT_EXECUTOR_ONLY'}
     for key in ['human_feedback', 'source_identity_correction', 'source_recovery', 'worker_continuation']:
         if receipt.get(key):take[key]=receipt[key]
+    if authority_record is not None:
+        take['root_authority'] = authority_record
     unit = take.get('worker_continuation')
     if unit:
-        if args.actor != 'ROOT_EXECUTOR' or os.environ.get('CODEX_THREAD_ID') != '01a0ffab-c9b7-7c40-b55b-e51535c156dd':
-            raise ValueError('WORKER_STATE_WRITE_NOT_AUTHORIZED')
         old_unit = (prior or {}).get('worker_continuation')
         if old_unit:
             from visual_memory.vpd_correct_source_worker import validate_serial_transition
